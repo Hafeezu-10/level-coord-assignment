@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAFEEZ PHONE ACCESSORIES | Checkout</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <div class="logo">
+            <i class="fas fa-mobile-alt"></i>
+            <span>HAFEEZ</span> PHONE
+        </div>
+        
+        <nav class="desktop-nav">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+        </nav>
+        
+        <div class="header-icons">
+            <i class="fas fa-search" id="searchIcon"></i>
+            <i class="fas fa-heart" id="wishlistIcon"></i>
+            <a href="cart.html" class="cart-icon">
+                <i class="fas fa-shopping-bag"></i>
+                <span id="cartCountMobile">0</span>
+            </a>
+            <i class="fas fa-bars" id="hamburger"></i>
+        </div>
+    </div>
+    
+    <div class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav-header">
+            <div class="logo">📱 HAFEEZ PHONE</div>
+            <i class="fas fa-times" id="closeMenu"></i>
+        </div>
+        <div class="mobile-nav-links">
+            <a href="index.html"><i class="fas fa-home"></i> Home</a>
+            <a href="products.html"><i class="fas fa-store"></i> Products</a>
+            <a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart (<span id="mobileCartCount">0</span>)</a>
+            <a href="#"><i class="fas fa-heart"></i> Wishlist</a>
+            <a href="#"><i class="fas fa-user"></i> Account</a>
+            <a href="#"><i class="fas fa-headset"></i> Support</a>
+        </div>
+        <div class="mobile-nav-footer">
+            <p>© 2025 HAFEEZ PHONE</p>
+        </div>
+    </div>
+    
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-container">
+            <i class="fas fa-search"></i>
+            <input type="text" id="searchInput" placeholder="Search products...">
+            <i class="fas fa-times" id="closeSearch"></i>
+        </div>
+        <div id="searchResults" class="search-results"></div>
+    </div>
+</header>
+
+<main>
+    <div class="page-header">
+        <h2>Checkout</h2>
+        <p>Complete your order</p>
+    </div>
+    
+    <div class="checkout-container">
+        <div class="order-summary">
+            <h3>Order Summary</h3>
+            <div id="checkoutItems"></div>
+            <div class="checkout-total">
+                <strong>Total: ₦<span id="checkoutTotal">0</span></strong>
+            </div>
+        </div>
+        
+        <div class="payment-form">
+            <h3>Payment Details</h3>
+            <form id="checkoutForm">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="text" placeholder="Delivery Address" required>
+                <input type="tel" placeholder="Phone Number" required>
+                <select required>
+                    <option value="">Select Payment Method</option>
+                    <option value="cash">Cash on Delivery</option>
+                    <option value="bank">Bank Transfer</option>
+                    <option value="card">Card Payment (Demo)</option>
+                </select>
+                <button type="submit">Place Order <i class="fas fa-check"></i></button>
+            </form>
+            
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-col">
+            <div class="logo">📱 HAFEEZ PHONE</div>
+            <p>Premium phone accessories at affordable prices. Quality guaranteed.</p>
+            <div class="payment-methods">
+                <i class="fab fa-cc-visa"></i>
+                <i class="fab fa-cc-mastercard"></i>
+                <i class="fab fa-cc-paypal"></i>
+                <i class="fas fa-university"></i>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Cart</a>
+            <a href="#">About Us</a>
+        </div>
+        <div class="footer-col">
+            <h4>Customer Service</h4>
+            <a href="#">Contact Us</a>
+            <a href="#">Returns Policy</a>
+            <a href="#">Shipping Info</a>
+            <a href="#">FAQs</a>
+        </div>
+        <div class="footer-col">
+            <h4>Contact Info</h4>
+            <p><i class="fas fa-phone"></i> +234 123 456 7890</p>
+            <p><i class="fas fa-envelope"></i> hafeezphone@gmail.com</p>
+            <p><i class="fas fa-map-marker-alt"></i> hadejia jigawa state, Nigeria</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 HAFEEZ PHONE ACCESSORIES. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

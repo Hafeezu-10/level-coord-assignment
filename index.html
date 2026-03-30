@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAFEEZ PHONE ACCESSORIES | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <div class="logo">
+            <i class="fas fa-mobile-alt"></i>
+            <span>HAFEEZ</span> PHONE
+        </div>
+        
+        <nav class="desktop-nav">
+            <a href="index.html" class="active">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+        </nav>
+        
+        <div class="header-icons">
+            <i class="fas fa-search" id="searchIcon"></i>
+            <i class="fas fa-heart" id="wishlistIcon"></i>
+            <a href="cart.html" class="cart-icon">
+                <i class="fas fa-shopping-bag"></i>
+                <span id="cartCountMobile">0</span>
+            </a>
+            <i class="fas fa-bars" id="hamburger"></i>
+        </div>
+    </div>
+    
+    <div class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav-header">
+            <div class="logo">📱 HAFEEZ PHONE</div>
+            <i class="fas fa-times" id="closeMenu"></i>
+        </div>
+        <div class="mobile-nav-links">
+            <a href="index.html"><i class="fas fa-home"></i> Home</a>
+            <a href="products.html"><i class="fas fa-store"></i> Products</a>
+            <a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart (<span id="mobileCartCount">0</span>)</a>
+            <a href="#"><i class="fas fa-heart"></i> Wishlist</a>
+            <a href="#"><i class="fas fa-user"></i> Account</a>
+            <a href="#"><i class="fas fa-headset"></i> Support</a>
+        </div>
+        <div class="mobile-nav-footer">
+            <p>© 2025 HAFEEZ PHONE</p>
+        </div>
+    </div>
+    
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-container">
+            <i class="fas fa-search"></i>
+            <input type="text" id="searchInput" placeholder="Search products...">
+            <i class="fas fa-times" id="closeSearch"></i>
+        </div>
+        <div id="searchResults" class="search-results"></div>
+    </div>
+</header>
+
+<main>
+    <div class="hero-slider">
+        <div class="slide active">
+            <div class="slide-content">
+                <h1>Premium Phone Accessories</h1>
+                <p>Up to 50% off on selected items</p>
+                <a href="products.html" class="btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+        <div class="slide">
+            <div class="slide-content">
+                <h1>Fast Charging Solutions</h1>
+                <p>65W GaN chargers in stock</p>
+                <a href="products.html" class="btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+        <div class="slide">
+            <div class="slide-content">
+                <h1>Free Delivery</h1>
+                <p>On orders over ₦20,000</p>
+                <a href="products.html" class="btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+        <button class="slider-btn prev" id="prevSlide"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-btn next" id="nextSlide"><i class="fas fa-chevron-right"></i></button>
+        <div class="slider-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </div>
+    
+    <section class="categories">
+        <div class="section-header">
+            <h2>Shop by Category</h2>
+            <p>Find what you're looking for</p>
+        </div>
+        <div class="categories-grid">
+            <div class="category-card">
+                <i class="fas fa-headphones"></i>
+                <h3>Audio</h3>
+                <p>12 Products</p>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-battery-full"></i>
+                <h3>Chargers</h3>
+                <p>8 Products</p>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>Cases</h3>
+                <p>15 Products</p>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Screen Protectors</h3>
+                <p>6 Products</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="featured-products">
+        <div class="section-header">
+            <h2>Featured Products</h2>
+            <p>Best selling items this week</p>
+        </div>
+        <div class="products-container" id="featuredProducts"></div>
+    </section>
+    
+    <section class="about-section">
+        <div class="about-container">
+            <div class="about-image">
+                <img src="image-1000.jpg.jpg" alt="Hafeez - Founder" onerror="this.src='https://via.placeholder.com/350x350?text=Hafeez+Founder'">
+                <div class="social-links">
+                    <a href="https://www.instagram.com/herpeezu__" target="_blank" class="social-link instagram">
+                        <i class="fab fa-instagram"></i> Instagram
+                    </a>
+                    <a href="https://www.linkedin.com/in/Hapeez Ibraheem🤓" target="_blank" class="social-link linkedin">
+                        <i class="fab fa-linkedin-in"></i> LinkedIn
+                    </a>
+                </div>
+            </div>
+            <div class="about-text">
+                <h2>About HAFEEZ PHONE</h2>
+                <p>Founded by <strong>Hafeez</strong>, we are dedicated to providing premium phone accessories at affordable prices. Quality is our top priority.</p>
+                <div class="stats">
+                    <div class="stat">
+                        <h3>5000+</h3>
+                        <p>Happy Customers</p>
+                    </div>
+                    <div class="stat">
+                        <h3>50+</h3>
+                        <p>Products</p>
+                    </div>
+                    <div class="stat">
+                        <h3>24/7</h3>
+                        <p>Support</p>
+                    </div>
+                </div>
+                <a href="#" class="btn-secondary">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+    
+    <section class="trust-badges">
+        <div class="badge">
+            <i class="fas fa-truck-fast"></i>
+            <div>
+                <h4>Free Shipping</h4>
+                <p>On orders over ₦20,000</p>
+            </div>
+        </div>
+        <div class="badge">
+            <i class="fas fa-credit-card"></i>
+            <div>
+                <h4>Secure Payment</h4>
+                <p>100% secure transactions</p>
+            </div>
+        </div>
+        <div class="badge">
+            <i class="fas fa-rotate-left"></i>
+            <div>
+                <h4>7-Day Returns</h4>
+                <p>Money back guarantee</p>
+            </div>
+        </div>
+        <div class="badge">
+            <i class="fas fa-headset"></i>
+            <div>
+                <h4>24/7 Support</h4>
+                <p>Customer service</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <i class="fas fa-envelope"></i>
+            <h3>Subscribe to Our Newsletter</h3>
+            <p>Get 10% off your first order and exclusive deals!</p>
+            <form id="newsletterForm">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit">Subscribe <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-col">
+            <div class="logo">📱 HAFEEZ PHONE</div>
+            <p>Premium phone accessories at affordable prices. Quality guaranteed.</p>
+            <div class="payment-methods">
+                <i class="fab fa-cc-visa"></i>
+                <i class="fab fa-cc-mastercard"></i>
+                <i class="fab fa-cc-paypal"></i>
+                <i class="fas fa-university"></i>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Cart</a>
+            <a href="#">About Us</a>
+        </div>
+        <div class="footer-col">
+            <h4>Customer Service</h4>
+            <a href="#">Contact Us</a>
+            <a href="#">Returns Policy</a>
+            <a href="#">Shipping Info</a>
+            <a href="#">FAQs</a>
+        </div>
+        <div class="footer-col">
+            <h4>Follow Us</h4>
+            <div class="footer-social">
+                <a href="https://www.instagram.com/herpeezu__" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="https://www.linkedin.com/in/Hapeez Ibraheem🤓" target="_blank"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 HAFEEZ PHONE ACCESSORIES. All rights reserved.</p>
+    </div>
+</footer>
+
+<button id="backToTop" class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+
+<script src="script.js"></script>
+</body>
+</html>
